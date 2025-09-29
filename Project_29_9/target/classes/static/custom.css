@@ -1,0 +1,44 @@
+/* src/main/resources/static/css/custom.css */
+
+/* 1. Định nghĩa bảng màu cơ bản */
+:root {
+    --primary-color: #3b5998; /* Màu xanh Facebook/chuyên nghiệp */
+    --secondary-color: #6c757d; 
+    --main-bg: #f4f7f9; /* Nền trắng xám nhẹ */
+}
+
+/* 2. Áp dụng nền cho toàn bộ Body */
+body {
+    background-color: var(--main-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 3. Nâng cấp Card (dùng cho các box chức năng) */
+.main-menu-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* Góc bo tròn hơn */
+}
+
+.main-menu-card:hover {
+    transform: translateY(-8px); /* Hiệu ứng nổi lên khi hover */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* 4. Định dạng lại Card Header */
+.card-header.bg-primary {
+    background-color: var(--primary-color) !important;
+    border-top-left-radius: 12px !important;
+    border-top-right-radius: 12px !important;
+    border-bottom: 4px solid #1e3c72; /* Đường viền dưới đậm hơn */
+}
+
+/* 5. Giao diện CRUD Table */
+.crud-table thead.bg-primary th {
+    background-color: var(--primary-color) !important;
+    color: white;
+    font-weight: 600;
+}
+.crud-table tbody tr:nth-child(even) {
+    background-color: #fcfcfc; /* Zebra striping nhẹ */
+}
